@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <title>My School | ICT 10 Project</title>
+    
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Poppins', sans-serif;
+}
+ /*nav bar design*/
+
+        .navbar {
+    background: linear-gradient(135deg, #330000, #330000);
+    padding: 12px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+        .navbar-brand {
+    font-weight: 800;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+    color: #fff !important;
+}
+
+    .navbar-nav .nav-link {
+    color: #f8f8f8 !important;
+    font-weight: 600;
+    margin: 0 6px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+    .navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+    .navbar-nav .nav-link.active {
+    background-color: #fff;
+    color: #7b1e3a !important;
+}
+
+    .navbar-toggler {
+    border: none;
+}
+
+    .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+h3 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+/* Call-to-action buttons */
+.btn-cta {
+    background: linear-gradient(135deg, #7b1e3a, #a33a5c);
+    color: #fff;
+    padding: 12px 26px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(123, 30, 58, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn-cta:hover {
+    background: linear-gradient(135deg, #a33a5c, #7b1e3a);
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(123, 30, 58, 0.4);
+}
+.footer {
+    margin-top: 60px;
+    padding: 15px 0;
+    text-align: center;
+    background-color: #7b1e3a;
+    color: white;
+    font-size: 0.9rem;
+}
+h1, h2 {
+    text-align: center;
+    color: #7b1e3a;
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    text-align: center;
+    margin: 20px 0 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+select {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 10px;
+    width: 50%;
+    max-width: 300px;
+    display: block;
+    margin: 0 auto 15px auto;
+    font-size: 1rem;
+}
+#summary {
+    margin: 25px auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 600px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.text-center.mt-4 h3 {
+    color: #7b1e3a;
+    margin-bottom: 15px;
+}
+button {
+    display: block;
+    margin: 0 auto;
+}
+
+    </style>
+
+
+</head>
+
+<body>
+
+<!--NABAR-->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">OBMC</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index3.html">GWA Calculator</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index2.html">School Clubs</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!--BODY-->
+<script type="py" src="main.py"></script>
+
+<h1>School Club Information</h1>
+<h2>Explore our clubs and find the perfect fit!</h2>
+
+<label for="clubs_sec">Choose a club:</label>
+<select id="clubs_sec">
+    <option value="">-- Select a Club --</option>
+    <option value="Social Science Club">Social Science Club</option>
+    <option value="Science Club">Science Club</option>
+    <option value="Communication Arts Club">Communication Arts Club</option>
+    <option value="Math Club">Math Club</option>
+    <option value="Volleyball Club">Volleyball Club</option>
+    <option value="Basketball Club">Basketball Club</option>
+</select>
+
+<button py-click="show_description">Show Description</button>
+
+<div id="summary"></div>
+
+<br><br><br>
+
+ <div class="text-center mt-4">
+    <h3>Submit and Check your grades here!</h3>
+    <a href="index3.html" class="btn btn-cta">Check your grades</a>
+</div>
+
+<!--footer-->
+<footer class="footer">
+    <p>© 2026 FABUL| ICT2Q 10 Project</p>
+</footer>
+
+
+</body>
+</html>
